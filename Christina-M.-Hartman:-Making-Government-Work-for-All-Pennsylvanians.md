@@ -1,4 +1,4 @@
- is the President and CEO of ChristinamHartman.com, an independent think tank focused on improving government performance for all Pennsylvanians. She has been working in government since she joined the University of Pennsylvania’s faculty in 1992. Hartman has appeared as a pundit, commentator, and analyst on various news programs throughout Pennsylvania and the United States.
+[Christina Hartman](https://christinamhartman.com/) is the President and CEO of ChristinamHartman.com, an independent think tank focused on improving government performance for all Pennsylvanians. She has been working in government since she joined the University of Pennsylvania’s faculty in 1992. Hartman has appeared as a pundit, commentator, and analyst on various news programs throughout Pennsylvania and the United States.
 
 ## How Government Can Help Pennsylvanians.
 
