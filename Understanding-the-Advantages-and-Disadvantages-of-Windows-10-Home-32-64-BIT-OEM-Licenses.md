@@ -1,6 +1,5 @@
 Choosing the right version of Windows for your PC can be confusing, especially with multiple editions available. One popular option for budget-conscious users is the Windows 10 Home 32 64 BIT OEM license. While it offers an affordable way to legally run Windows, it comes with certain limitations that users should understand before making a purchase.
 
-[Imgur](https://imgur.com/3lq4vF2)
 
 The OEM version is designed primarily for pre-installed systems or DIY PC builds. It provides the essential features most home users need while keeping costs low. However, unlike retail versions, OEM licenses have specific restrictions that can impact flexibility and long-term use. Understanding both the pros and cons is key to deciding whether this license is the right fit for your setup.
 
